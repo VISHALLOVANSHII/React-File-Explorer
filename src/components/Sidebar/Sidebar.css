@@ -1,0 +1,10 @@
+﻿.sidebar { width: 280px; min-width: 280px; border-right: 1px solid #e2e8f0; display: flex; flex-direction: column; background: #f8fafc; height: 100%; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-sizing: border-box; z-index: 5; }
+.tree-container { flex-grow: 1; overflow-y: auto; padding: 12px; }
+.results-heading { margin: 0 0 8px 4px; font-size: 11px; color: #718096; text-transform: uppercase; letter-spacing: 0.5px; }
+.no-results { font-size: 12px; color: #a0aec0; padding-left: 6px; font-style: italic; }
+
+@media (max-width: 768px) {
+  .sidebar { position: absolute; left: 0; top: 55px; height: calc(100vh - 55px); background: #ffffff; box-shadow: 4px 0 10px rgba(0,0,0,0.05); }
+  .sidebar.collapsed { transform: translateX(-100%); width: 0; min-width: 0; overflow: hidden; border: none; }
+  .sidebar.open { transform: translateX(0); width: 280px; }
+}

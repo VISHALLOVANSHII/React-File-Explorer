@@ -1,0 +1,86 @@
+﻿.tree-node-wrapper {
+  display: block;
+}
+
+.tree-node {
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  user-select: none;
+  transition: background 0.15s;
+  margin: 2px 0;
+}
+
+.tree-node:hover {
+  background-color: #f0f4f8;
+}
+
+.tree-node.active {
+  background-color: #e2f0fe;
+  color: #007acc;
+  font-weight: 500;
+}
+
+/* Arrow indicator space separation */
+.arrow-indicator {
+  display: inline-block;
+  width: 14px;
+  min-width: 14px;
+  font-size: 10px;
+  color: #718096;
+  margin-right: 4px;
+  text-align: center;
+}
+
+/* Icon configuration margin */
+.icon {
+  font-size: 16px;
+  margin-right: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.name {
+  font-size: 14px;
+  color: #2d3748;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tree-node.active .name {
+  color: #007acc;
+}
+
+.actions {
+  display: none;
+  gap: 6px;
+  margin-left: auto;
+  padding-left: 10px;
+}
+
+.tree-node:hover .actions {
+  display: flex;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 2px;
+  opacity: 0.6;
+}
+
+.actions button:hover {
+  opacity: 1;
+}
+
+/* Clean nested padding alignment matching the spec */
+.nested-children {
+  padding-left: 20px;
+  margin-left: 6px;
+  border-left: 1px dashed #cbd5e0;
+}

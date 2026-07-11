@@ -1,0 +1,20 @@
+﻿.explorer-panel { flex-grow: 1; display: flex; flex-direction: column; height: 100%; background: #ffffff; overflow: hidden; }
+.file-header { padding: 14px 20px; border-bottom: 1px solid #e2e8f0; background: #ffffff; }
+.file-tag { font-size: 10px; font-weight: 700; color: #007acc; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 2px; }
+.file-header h2 { margin: 0; font-size: 16px; color: #1a202c; font-weight: 600; }
+.file-content { flex-grow: 1; display: flex; background: #2d3748; }
+
+.code-editor-textarea {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: #2d3748;
+  color: #edf2f7;
+  padding: 20px;
+  font-family: 'Fira Code', Consolas, Monaco, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: none;
+  box-sizing: border-box;
+}
