@@ -1,10 +1,64 @@
-﻿.modal-overlay { position: fixed; top:0; left:0; right:0; bottom:0; background: rgba(26, 32, 44, 0.4); display: flex; justify-content: center; align-items: center; z-index: 100; backdrop-filter: blur(2px); }
-.modal-content { background: white; padding: 20px; border-radius: 6px; width: 340px; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
-.modal-content h3 { margin: 0 0 12px 0; font-size: 15px; color: #1a202c; }
-.modal-content input { width: 100%; padding: 8px 12px; margin-bottom: 8px; box-sizing: border-box; border: 1px solid #cbd5e0; border-radius: 4px; font-size: 13px; }
-.modal-content input:focus { outline: none; border-color: #007acc; }
-.error-msg { color: #e53e3e; font-size: 11px; margin: 0 0 12px 0; font-weight: 500; }
-.modal-actions { display: flex; justify-content: flex-end; gap: 8px; }
-.modal-actions button { padding: 6px 14px; font-size: 12px; border-radius: 4px; cursor: pointer; border: none; }
-.btn-cancel { background: #edf2f7; color: #4a5568; }
-.btn-save { background: #007acc; color: white; }
+﻿.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(26, 32, 44, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  backdrop-filter: blur(2px);
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  width: 340px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+.modal-content h3 {
+  margin: 0 0 12px 0;
+  font-size: 15px;
+  color: #1a202c;
+}
+.modal-content input {
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e0;
+  border-radius: 4px;
+  font-size: 13px;
+}
+.modal-content input:focus {
+  outline: none;
+  border-color: #007acc;
+}
+.error-msg {
+  color: #e53e3e;
+  font-size: 11px;
+  margin: 0 0 12px 0;
+  font-weight: 500;
+}
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.modal-actions button {
+  padding: 6px 14px;
+  font-size: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+}
+.btn-cancel {
+  background: #edf2f7;
+  color: #4a5568;
+}
+.btn-save {
+  background: #007acc;
+  color: white;
+}
